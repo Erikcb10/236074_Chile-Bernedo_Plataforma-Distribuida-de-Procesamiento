@@ -1,0 +1,24 @@
+{
+  "job_id": "2905ff8d-db25-4eeb-ab41-2ddda333c944",
+  "num_comprobantes": 30000,
+  "replicas_configured": 4,
+  "pod_deleted": "worker-f6464c9ff-jnbp8",
+  "force_kill": false,
+  "kill_at_elapsed_s": 2.148,
+  "chunks_completed_at_kill": 76,
+  "total_chunks": 300,
+  "chunks_completed_final": 300,
+  "t_distributed_s": 7.554416,
+  "duplicate_chunks_ignored": 0,
+  "workers_participated": {
+    "worker-f6464c9ff-jnbp8": 21,
+    "worker-f6464c9ff-pr4p9": 77,
+    "worker-f6464c9ff-qgvvg": 77,
+    "worker-f6464c9ff-tbwqh": 77,
+    "worker-f6464c9ff-wrst4": 48
+  },
+  "exact_match_with_sequential": true,
+  "seq_integrity_sha256": "165d7e34a4a4e55a433c5c176c6de8ccdc35ac215040b65a17a95b40802b5a7a",
+  "par_integrity_sha256": "165d7e34a4a4e55a433c5c176c6de8ccdc35ac215040b65a17a95b40802b5a7a",
+  "pods_after_recovery": "NAME                     READY   STATUS    RESTARTS   AGE    IP            NODE                     NOMINATED NODE   READINESS GATES\nworker-f6464c9ff-pr4p9   1/1     Running   0          116s   10.244.0.9    paralela-control-plane   <none>           <none>\nworker-f6464c9ff-qgvvg   1/1     Running   0          3m     10.244.0.8    paralela-control-plane   <none>           <none>\nworker-f6464c9ff-tbwqh   1/1     Running   0          116s   10.244.0.10   paralela-control-plane   <none>           <none>\nworker-f6464c9ff-wrst4   1/1     Running   0          7s     10.244.0.11   paralela-control-plane   <none>           <none>"
+}
